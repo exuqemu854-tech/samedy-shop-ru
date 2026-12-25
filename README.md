@@ -1,0 +1,1 @@
+# samedy-shop-ru
